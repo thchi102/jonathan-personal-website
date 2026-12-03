@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-canvas: #131314;
+  --color-panel: #1e1f20;
+  --color-panel-hover: #282a2c;
+  --color-line: #2f3133;
+  --color-muted: #9aa0a6;
+  --font-sans: "Inter", "Google Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-canvas text-neutral-200 antialiased;
+  color-scheme: dark;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #3c4043 transparent;
+}
